@@ -1,6 +1,6 @@
 # General Refreshers
 
-Rememebr to look at the following to jog your memory:
+> Remember to look at the following to jog your memory:
 
 1. Spanning Tree Configuration
 2. VLAN Logic so you don't look dumb
