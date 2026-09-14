@@ -19,6 +19,6 @@ interface vlan xy
 ip address xxx.xxx.xxx.xxx 255.xxx.xxx.xxx
 
 
-# this is just a nice thing to put 
+# do this
 no shutdown
 ```
