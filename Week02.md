@@ -13,12 +13,6 @@
 | `Switch(config-line)#` | Line config | `line console 0` |
  
 
- 
-- `exit` — up exactly one level
-- `end` or `Ctrl+Z` — straight back to privileged EXEC from anywhere in config
-- `disable` — privileged EXEC back down to user EXEC
-**The `do` shortcut.** Show commands only run from privileged EXEC, so checking your work normally means leaving config mode and climbing back in. Prefixing with `do` runs it without moving:
- 
 ```
 Switch(config-if-range)# do show vlan brief
 ```
