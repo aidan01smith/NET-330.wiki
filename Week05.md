@@ -110,20 +110,3 @@ A North PC successfully pinged a South PC, which confirmed cross-VLAN communicat
 The DNS server got a static IP of `10.10.1.3`. I turned on the DNS service and created two A records: `dns.ten.com` and `dhcp.ten.com`. Then I went back to the DHCP pools and set the DNS server to `10.10.1.3`, so clients would receive the right DNS address automatically.
 
 To verify, I ran `ping dns.ten.com` from a client. The name resolved to the correct IP, and I captured a screenshot of that resolution.
-
-## 7. What I took away from it
-
-- Hierarchical design simplifies troubleshooting, since each layer has a clear job
-- DHCP relay is mandatory in routed VLAN environments, since requests don't cross VLAN boundaries
-- Proper subnet planning prevents scaling problems down the line
-- DNS integration completes enterprise functionality
-- Incremental testing prevents major rework, because you find the problem in the layer you just built instead of somewhere downstream
-
-## 8. What I submitted
-
-- Subnet table
-- Packet Tracer workspace screenshot
-- DHCP assignment screenshot
-- Inter-subnet ping screenshot
-- DNS resolution screenshot
-- Bonus configuration screenshots
