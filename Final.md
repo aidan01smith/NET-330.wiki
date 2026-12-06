@@ -1,9 +1,5 @@
 # Final Project Part 1: Network Review Notes
  
-**Source files:** `Final_Project_Part_1.pkt` (Packet Tracer 9.0.1) and `Final_Project_Subnet_Table.xlsx`
-**Review date:** December 6, 2026
- 
-**Method:** The .pkt file was decoded and each device's running config, startup config, VLAN database, cabling and PC IP settings were read directly. Packet Tracer does not save live output, so the routes and ping results below are what the saved configuration produces. The commands in Section 7 confirm them in Packet Tracer.
  
 ---
  
